@@ -1,0 +1,884 @@
+\documentclass[12pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{geometry}
+\geometry{margin=1in}
+\usepackage{hyperref}
+\usepackage{xcolor}
+\usepackage{booktabs}
+\usepackage{longtable}
+\usepackage{enumitem}
+\usepackage{titlesec}
+\usepackage{fancyhdr}
+\usepackage{graphicx}
+
+% Color definitions
+\definecolor{darkblue}{RGB}{0,51,102}
+\definecolor{lightblue}{RGB}{230,242,255}
+
+% Hyperlink setup
+\hypersetup{
+    colorlinks=true,
+    linkcolor=darkblue,
+    urlcolor=blue,
+    citecolor=darkblue
+}
+
+% Header/Footer
+\pagestyle{fancy}
+\fancyhf{}
+\rhead{AI Underwater Research Topics - MPhil Level}
+\lhead{\thepage}
+\renewcommand{\headrulewidth}{0.4pt}
+
+\title{\textbf{\Huge AI in Underwater Environments}\\[0.5cm]
+\large Comprehensive Research Topics for MPhil Research\\[0.3cm]
+\normalsize With Related Papers, Research Gaps \& Potential Contributions}
+\author{Prepared for: MPhil Research Guidance}
+\date{January 2026}
+
+\begin{document}
+
+\maketitle
+\thispagestyle{empty}
+
+\begin{abstract}
+This document presents a comprehensive collection of cutting-edge research topics in the domain of \textbf{Artificial Intelligence (AI) for Underwater Applications}. The topics are categorized into three main areas: (1) Image-based AI underwater research, (2) Non-image based AI underwater research, and (3) AI-based underwater sensors. Each category includes research topics with related papers, author names, publication years, identified research gaps, and potential research contributions suitable for MPhil level research.
+\end{abstract}
+
+\tableofcontents
+\newpage
+
+%==============================================================================
+% CATEGORY 1: IMAGE-BASED AI UNDERWATER RESEARCH
+%==============================================================================
+\section{Category 1: Image-Based AI Underwater Research}
+\label{sec:image-based}
+
+This category focuses on research topics that utilize underwater images, videos, and visual data for AI-based processing, enhancement, detection, and recognition.
+
+%------------------------------------------------------------------------------
+\subsection{Topic 1.1: Underwater Image Enhancement using Deep Learning}
+%------------------------------------------------------------------------------
+
+\subsubsection{Description}
+Underwater images suffer from color distortion, low contrast, haze, and poor visibility due to light absorption and scattering. Deep learning techniques like GANs, CNNs, and diffusion models are being used to enhance image quality.
+
+\subsubsection{Related Papers}
+\begin{enumerate}[leftmargin=*]
+    \item \textbf{Ali, M., Hassan, N., Ventura, L., et al.} (2025). ``AQUA-Net: Adaptive Frequency Fusion and Illumination Aware Network for Underwater Image Enhancement.'' \textit{arXiv:2512.05960}.\\
+    \textcolor{blue}{\url{https://arxiv.org/abs/2512.05960}}
+    
+    \item \textbf{Jain, N., Alhajjar, E.} (2025). ``Denoising Diffusion as a New Framework for Underwater Images.'' \textit{arXiv:2510.09934}.\\
+    \textcolor{blue}{\url{https://arxiv.org/abs/2510.09934}}
+    
+    \item \textbf{Varur, S., Hanchinamani, A.R., Bagewadi, T.S., et al.} (2025). ``DISC-GAN: Disentangling Style and Content for Cluster-Specific Synthetic Underwater Image Generation.'' \textit{arXiv:2510.10782}.\\
+    \textcolor{blue}{\url{https://arxiv.org/abs/2510.10782}}
+    
+    \item \textbf{Martinel, N., Pucci, R.} (2025). ``Physics Informed Capsule Enhanced Variational AutoEncoder for Underwater Image Enhancement.'' \textit{arXiv:2506.04753}.\\
+    \textcolor{blue}{\url{https://arxiv.org/abs/2506.04753}}
+    
+    \item \textbf{Devecioglu, O.C., Kiranyaz, S., Yamac, M., Gabbouj, M.} (2025). ``Expert Operational GANs: Towards Real-Color Underwater Image Restoration.'' \textit{arXiv:2507.11562}.\\
+    \textcolor{blue}{\url{https://arxiv.org/abs/2507.11562}}
+\end{enumerate}
+
+\subsubsection{Research Gaps}
+\begin{itemize}
+    \item \textcolor{red}{\textbf{Gap 1:}} Limited real-time processing capability for edge devices and AUVs
+    \item \textcolor{red}{\textbf{Gap 2:}} Lack of standardized benchmark datasets for diverse underwater conditions
+    \item \textcolor{red}{\textbf{Gap 3:}} Poor generalization across different water types (murky, clear, deep-sea)
+    \item \textcolor{red}{\textbf{Gap 4:}} Integration of physics-based models with deep learning remains unexplored
+\end{itemize}
+
+\subsubsection{Potential Research Contributions}
+\begin{itemize}
+    \item \textcolor{blue}{\textbf{Contribution 1:}} Develop lightweight transformer-based models for real-time underwater image enhancement on embedded systems
+    \item \textcolor{blue}{\textbf{Contribution 2:}} Create a multi-domain underwater image dataset covering Pakistani coastal waters
+    \item \textcolor{blue}{\textbf{Contribution 3:}} Design hybrid physics-informed neural networks for better color restoration
+\end{itemize}
+
+%------------------------------------------------------------------------------
+\subsection{Topic 1.2: Underwater Object Detection using YOLO and Transformers}
+%------------------------------------------------------------------------------
+
+\subsubsection{Description}
+Object detection in underwater environments is critical for marine life monitoring, debris detection, and infrastructure inspection. YOLO variants and Vision Transformers are achieving state-of-the-art results.
+
+\subsubsection{Related Papers}
+\begin{enumerate}[leftmargin=*]
+    \item \textbf{Nabahirwa, E., Song, W., Zhang, M., Chen, S.} (2025). ``An Empirical Study on the Robustness of YOLO Models for Underwater Object Detection.'' \textit{arXiv:2509.17561}.\\
+    \textcolor{blue}{\url{https://arxiv.org/abs/2509.17561}}
+    
+    \item \textbf{Hung, G., Rodriguez, I.F.} (2025). ``A Comparative Study of YOLOv8 to YOLOv11 Performance in Underwater Vision Tasks.'' \textit{arXiv:2509.12682}.\\
+    \textcolor{blue}{\url{https://arxiv.org/abs/2509.12682}}
+    
+    \item \textbf{Nawarathne, U., Kumari, H., Kumari, L.} (2025). ``Underwater Waste Detection Using Deep Learning: A Performance Comparison of YOLOv7 to 10 and Faster RCNN.'' \textit{arXiv:2507.18967}.\\
+    \textcolor{blue}{\url{https://arxiv.org/abs/2507.18967}}
+    
+    \item \textbf{Bhandari, H., Liu, P.} (2025). ``Deep Learning for Underwater Object Detection: From CNNs to Transformer-based Real-time Solutions.'' \textit{IEEE ICRA 2025}.\\
+    \textcolor{blue}{\url{https://ieeexplore.ieee.org/abstract/document/11196382/}}
+    
+    \item \textbf{Nabahirwa, E., Song, W., Zhang, M., et al.} (2025). ``A Structured Review of Underwater Object Detection Challenges and Solutions: From Traditional to Large Vision Language Models.'' \textit{arXiv:2509.08490}.\\
+    \textcolor{blue}{\url{https://arxiv.org/abs/2509.08490}}
+\end{enumerate}
+
+\subsubsection{Research Gaps}
+\begin{itemize}
+    \item \textcolor{red}{\textbf{Gap 1:}} Small object detection in low-visibility conditions remains challenging
+    \item \textcolor{red}{\textbf{Gap 2:}} Domain adaptation from surface to underwater imagery is underexplored
+    \item \textcolor{red}{\textbf{Gap 3:}} Limited labeled underwater datasets for rare marine species
+    \item \textcolor{red}{\textbf{Gap 4:}} Real-time detection on resource-constrained AUV platforms
+\end{itemize}
+
+\subsubsection{Potential Research Contributions}
+\begin{itemize}
+    \item \textcolor{blue}{\textbf{Contribution 1:}} Develop attention-enhanced YOLO models specifically optimized for underwater turbidity
+    \item \textcolor{blue}{\textbf{Contribution 2:}} Create few-shot learning framework for rare underwater species detection
+    \item \textcolor{blue}{\textbf{Contribution 3:}} Design knowledge distillation techniques for lightweight underwater detectors
+\end{itemize}
+
+%------------------------------------------------------------------------------
+\subsection{Topic 1.3: Underwater Instance Segmentation and Semantic Segmentation}
+%------------------------------------------------------------------------------
+
+\subsubsection{Description}
+Pixel-level understanding of underwater scenes through segmentation helps in coral reef mapping, marine habitat analysis, and autonomous navigation.
+
+\subsubsection{Related Papers}
+\begin{enumerate}[leftmargin=*]
+    \item \textbf{Li, B., Huo, T., Zhang, D., et al.} (2025). ``Exploring the Underwater World Segmentation without Extra Training.'' \textit{arXiv:2511.07923}. \textit{[Introduces AquaOV255 dataset with 255 categories and 20K+ images]}\\
+    \textcolor{blue}{\url{https://arxiv.org/abs/2511.07923}}
+    
+    \item \textbf{Li, B., Wang, F., Zhang, D., et al.} (2025). ``MARIS: Marine Open-Vocabulary Instance Segmentation with Geometric Enhancement and Semantic Alignment.'' \textit{arXiv:2510.15398}.\\
+    \textcolor{blue}{\url{https://arxiv.org/abs/2510.15398}}
+    
+    \item \textbf{Contini, M., Illien, V., Poulain, S., et al.} (2025). ``The Point is the Mask: Scaling Coral Reef Segmentation with Weak Supervision.'' \textit{arXiv:2508.18958}.\\
+    \textcolor{blue}{\url{https://arxiv.org/abs/2508.18958}}
+    
+    \item \textbf{Macrohon, J.J.E., Hung, G.} (2025). ``Deep Learning Models for Coral Bleaching Classification in Multi-Condition Underwater Image Datasets.'' \textit{arXiv:2511.00021}.\\
+    \textcolor{blue}{\url{https://arxiv.org/abs/2511.00021}}
+\end{enumerate}
+
+\subsubsection{Research Gaps}
+\begin{itemize}
+    \item \textcolor{red}{\textbf{Gap 1:}} Open-vocabulary segmentation for novel marine species
+    \item \textcolor{red}{\textbf{Gap 2:}} Temporal consistency in underwater video segmentation
+    \item \textcolor{red}{\textbf{Gap 3:}} Weakly-supervised methods for reducing annotation effort
+    \item \textcolor{red}{\textbf{Gap 4:}} Cross-domain adaptation between different water bodies
+\end{itemize}
+
+\subsubsection{Potential Research Contributions}
+\begin{itemize}
+    \item \textcolor{blue}{\textbf{Contribution 1:}} Develop foundation models for underwater panoptic segmentation
+    \item \textcolor{blue}{\textbf{Contribution 2:}} Create semi-supervised segmentation framework using unlabeled underwater videos
+    \item \textcolor{blue}{\textbf{Contribution 3:}} Design domain-adaptive segmentation for Arabian Sea marine environments
+\end{itemize}
+
+%------------------------------------------------------------------------------
+\subsection{Topic 1.4: Underwater 3D Reconstruction and Gaussian Splatting}
+%------------------------------------------------------------------------------
+
+\subsubsection{Description}
+3D scene reconstruction from underwater imagery enables virtual exploration, archaeological documentation, and habitat monitoring. Novel techniques like Gaussian Splatting are being adapted for underwater use.
+
+\subsubsection{Related Papers}
+\begin{enumerate}[leftmargin=*]
+    \item \textbf{Xing, W., Chen, J., Yang, Z., et al.} (2025). ``UW-3DGS: Underwater 3D Reconstruction with Physics-Aware Gaussian Splatting.'' \textit{arXiv:2508.06169}.\\
+    \textcolor{blue}{\url{https://arxiv.org/abs/2508.06169}}
+    
+    \item \textbf{Chen, L., Tang, J., Chui, A.P.Y., et al.} (2025). ``SonarSweep: Fusing Sonar and Vision for Robust 3D Reconstruction via Plane Sweeping.'' \textit{arXiv:2511.00392}.\\
+    \textcolor{blue}{\url{https://arxiv.org/abs/2511.00392}}
+    
+    \item \textbf{Ismiroglou, V., Pedersen, M., Bengtson, S.H., et al.} (2025). ``Sea-ing Through Scattered Rays: Revisiting the Image Formation Model for Realistic Underwater Image Generation.'' \textit{arXiv:2509.15011}.\\
+    \textcolor{blue}{\url{https://arxiv.org/abs/2509.15011}}
+\end{enumerate}
+
+\subsubsection{Research Gaps}
+\begin{itemize}
+    \item \textcolor{red}{\textbf{Gap 1:}} Handling dynamic underwater scenes (moving fish, plants)
+    \item \textcolor{red}{\textbf{Gap 2:}} Integration of multi-modal sensors (camera + sonar) for robust reconstruction
+    \item \textcolor{red}{\textbf{Gap 3:}} Real-time 3D mapping for AUV navigation
+    \item \textcolor{red}{\textbf{Gap 4:}} Underwater-specific neural radiance field optimization
+\end{itemize}
+
+\subsubsection{Potential Research Contributions}
+\begin{itemize}
+    \item \textcolor{blue}{\textbf{Contribution 1:}} Develop physics-aware NeRF models for turbid water conditions
+    \item \textcolor{blue}{\textbf{Contribution 2:}} Create real-time SLAM system using Gaussian Splatting for AUVs
+    \item \textcolor{blue}{\textbf{Contribution 3:}} Design multi-view stereo methods robust to water caustics
+\end{itemize}
+
+%------------------------------------------------------------------------------
+\subsection{Topic 1.5: Vision-Language Models for Underwater Understanding}
+%------------------------------------------------------------------------------
+
+\subsubsection{Description}
+Large Vision-Language Models (VLMs) are being adapted for underwater scene understanding, enabling natural language queries about marine environments.
+
+\subsubsection{Related Papers}
+\begin{enumerate}[leftmargin=*]
+    \item \textbf{Tian, B., Zhao, L., Chen, B., et al.} (2025). ``AquaVLM: Improving Underwater Situation Awareness with Mobile Vision Language Models.'' \textit{arXiv:2510.21722}.\\
+    \textcolor{blue}{\url{https://arxiv.org/abs/2510.21722}}
+    
+    \item \textbf{Xue, X., Zhou, Y., Yan, D., et al.} (2025). ``UVLM: Benchmarking Video Language Model for Underwater World Understanding.'' \textit{AAAI 2026, arXiv:2507.02373}.\\
+    \textcolor{blue}{\url{https://arxiv.org/abs/2507.02373}}
+    
+    \item \textbf{Truong, Q.T., Wong, Y.K., Dang, V.H.K.T., et al.} (2025). ``MSC: A Marine Wildlife Video Dataset with Grounded Segmentation and Clip-Level Captioning.'' \textit{ACMMM 2025, arXiv:2508.04549}.\\
+    \textcolor{blue}{\url{https://arxiv.org/abs/2508.04549}}
+\end{enumerate}
+
+\subsubsection{Research Gaps}
+\begin{itemize}
+    \item \textcolor{red}{\textbf{Gap 1:}} Limited underwater-specific training data for VLMs
+    \item \textcolor{red}{\textbf{Gap 2:}} Hallucination problems when identifying rare marine species
+    \item \textcolor{red}{\textbf{Gap 3:}} Real-time VLM inference on underwater robots
+    \item \textcolor{red}{\textbf{Gap 4:}} Multi-lingual support for diverse oceanographic communities
+\end{itemize}
+
+\subsubsection{Potential Research Contributions}
+\begin{itemize}
+    \item \textcolor{blue}{\textbf{Contribution 1:}} Fine-tune foundation VLMs on curated underwater datasets
+    \item \textcolor{blue}{\textbf{Contribution 2:}} Develop grounded VLM for underwater species identification with taxonomic knowledge
+    \item \textcolor{blue}{\textbf{Contribution 3:}} Create benchmark for underwater visual question answering
+\end{itemize}
+
+%==============================================================================
+% CATEGORY 2: NON-IMAGE BASED AI UNDERWATER RESEARCH
+%==============================================================================
+\newpage
+\section{Category 2: Non-Image Based AI Underwater Research}
+\label{sec:non-image-based}
+
+This category covers AI research that does NOT rely on visual/image data. Instead, it focuses on acoustic signals, sonar, navigation, communication, and other modalities.
+
+%------------------------------------------------------------------------------
+\subsection{Topic 2.1: Underwater Acoustic Target Recognition (UATR)}
+%------------------------------------------------------------------------------
+
+\subsubsection{Description}
+Classification and recognition of underwater acoustic signals from ships, submarines, and marine life using deep learning on spectrograms and raw audio.
+
+\subsubsection{Related Papers}
+\begin{enumerate}[leftmargin=*]
+    \item \textbf{Feng, S., Ma, S., Zhu, X.} (2025). ``Graph Embedding with Mel-spectrograms for Underwater Acoustic Target Recognition.'' \textit{IEEE Journal of Oceanic Engineering, arXiv:2512.11545}.\\
+    \textcolor{blue}{\url{https://arxiv.org/abs/2512.11545}}
+    
+    \item \textbf{Domingos, L.C.F., Brinkworth, R., Santos, P.E., Sammut, K.} (2025). ``Improving Underwater Acoustic Classification Through Learnable Gabor Filter Convolution and Attention Mechanisms.'' \textit{arXiv:2512.14714}.\\
+    \textcolor{blue}{\url{https://arxiv.org/abs/2512.14714}}
+    
+    \item \textbf{Domingos, F.P.F., Ihianle, I.K., Kaiwartya, O., et al.} (2025). ``Sex and Age Determination in European Lobsters using AI-Enhanced Bioacoustics.'' \textit{arXiv:2511.16848}.\\
+    \textcolor{blue}{\url{https://arxiv.org/abs/2511.16848}}
+    
+    \item \textbf{Rasmussen, N.R., Rizk, R., Wang, L., Santosh, K.C.} (2025). ``Ecologically Valid Benchmarking and Adaptive Attention: Scalable Marine Bioacoustic Monitoring.'' \textit{arXiv:2509.04682}.\\
+    \textcolor{blue}{\url{https://arxiv.org/abs/2509.04682}}
+\end{enumerate}
+
+\subsubsection{Research Gaps}
+\begin{itemize}
+    \item \textcolor{red}{\textbf{Gap 1:}} Limited labeled acoustic datasets for diverse underwater environments
+    \item \textcolor{red}{\textbf{Gap 2:}} Noise robustness in shallow water acoustics
+    \item \textcolor{red}{\textbf{Gap 3:}} Few-shot learning for rare acoustic signatures
+    \item \textcolor{red}{\textbf{Gap 4:}} Explainability of acoustic classification models
+\end{itemize}
+
+\subsubsection{Potential Research Contributions}
+\begin{itemize}
+    \item \textcolor{blue}{\textbf{Contribution 1:}} Develop self-supervised learning for underwater acoustic embeddings
+    \item \textcolor{blue}{\textbf{Contribution 2:}} Create noise-robust acoustic classification using adversarial training
+    \item \textcolor{blue}{\textbf{Contribution 3:}} Design explainable AI methods for underwater sound interpretation
+\end{itemize}
+
+%------------------------------------------------------------------------------
+\subsection{Topic 2.2: Autonomous Underwater Vehicle (AUV) Navigation and Path Planning}
+%------------------------------------------------------------------------------
+
+\subsubsection{Description}
+AI-based navigation systems for AUVs using reinforcement learning, SLAM, and inertial sensors for GNSS-denied underwater environments.
+
+\subsubsection{Related Papers}
+\begin{enumerate}[leftmargin=*]
+    \item \textbf{Albore, A., Fiorino, H., Pellier, D.} (2026). ``A Beacon Based Solution for Autonomous UUVs GNSS-Denied Stealthy Navigation.'' \textit{IEEE TechDefense 2025, arXiv:2601.15802}.\\
+    \textcolor{blue}{\url{https://arxiv.org/abs/2601.15802}}
+    
+    \item \textbf{Sahoo, A.K., Klein, I.} (2026). ``PiDR: Physics-Informed Inertial Dead Reckoning for Autonomous Platforms.'' \textit{arXiv:2601.03040}.\\
+    \textcolor{blue}{\url{https://arxiv.org/abs/2601.03040}}
+    
+    \item \textbf{Jayarathne, K.A.I.N., Rathnayaka, R.M.N.M., Peiris, D.P.S.S.} (2025). ``Autonomous Underwater Cognitive System for Adaptive Navigation: A SLAM-Integrated Cognitive Architecture.'' \textit{arXiv:2511.11845}.\\
+    \textcolor{blue}{\url{https://arxiv.org/abs/2511.11845}}
+    
+    \item \textbf{Zieglmeier, S., Erdmann, N., Warakagoda, N.D.} (2025). ``Reinforcement Learning for Pollution Detection in a Randomized, Sparse and Nonstationary Environment with an Autonomous Underwater Vehicle.'' \textit{arXiv:2510.26347}.\\
+    \textcolor{blue}{\url{https://arxiv.org/abs/2510.26347}}
+    
+    \item \textbf{Chang, K., Vivekanandan, R., Pragin, N., et al.} (2025). ``Learning to Dock: A Simulation-based Study on Closing the Sim2Real Gap in Autonomous Underwater Docking.'' \textit{ICRA 2025 Workshop, arXiv:2506.17823}.\\
+    \textcolor{blue}{\url{https://arxiv.org/abs/2506.17823}}
+\end{enumerate}
+
+\subsubsection{Research Gaps}
+\begin{itemize}
+    \item \textcolor{red}{\textbf{Gap 1:}} Sim-to-real transfer for underwater reinforcement learning
+    \item \textcolor{red}{\textbf{Gap 2:}} Long-term autonomy in dynamic ocean currents
+    \item \textcolor{red}{\textbf{Gap 3:}} Multi-AUV coordination and swarm navigation
+    \item \textcolor{red}{\textbf{Gap 4:}} Energy-efficient path planning for extended missions
+\end{itemize}
+
+\subsubsection{Potential Research Contributions}
+\begin{itemize}
+    \item \textcolor{blue}{\textbf{Contribution 1:}} Develop domain randomization techniques for underwater RL
+    \item \textcolor{blue}{\textbf{Contribution 2:}} Create hybrid classical-learning navigation systems
+    \item \textcolor{blue}{\textbf{Contribution 3:}} Design current-aware path planning using ocean prediction models
+\end{itemize}
+
+%------------------------------------------------------------------------------
+\subsection{Topic 2.3: Underwater Communication using AI}
+%------------------------------------------------------------------------------
+
+\subsubsection{Description}
+AI-enhanced underwater communication systems including acoustic channel modeling, semantic communication, and visible light communication (UVLC).
+
+\subsubsection{Related Papers}
+\begin{enumerate}[leftmargin=*]
+    \item \textbf{Li, K., Chitre, M.} (2025). ``Diffusion-based Surrogate Model for Time-varying Underwater Acoustic Channels.'' \textit{arXiv:2511.18078}.\\
+    \textcolor{blue}{\url{https://arxiv.org/abs/2511.18078}}
+    
+    \item \textbf{Loureiro, J.P., Delgado, P., Ribeiro, T.F., et al.} (2025). ``On the Resilience of Underwater Semantic Wireless Communications.'' \textit{arXiv:2506.23350}.\\
+    \textcolor{blue}{\url{https://arxiv.org/abs/2506.23350}}
+    
+    \item \textbf{Salama, W.M., Aly, M.H., El-Shafai, W.} (2026). ``DenseFormer-UVLC: Intelligent Hybrid Deep Learning Framework for Adaptive Beam Steering and Modulation in Underwater Visible Light Communication.'' \textit{Optical Switching and Networking}.\\
+    \textcolor{blue}{\url{https://www.sciencedirect.com/science/article/pii/S157342772600010X}}
+    
+    \item \textbf{Seol, S., Kim, M., Chung, J.} (2025). ``Deep-learning based Multi-node Channel Quality Estimation for Underwater Acoustic Communications.'' \textit{Applied Ocean Research}.\\
+    \textcolor{blue}{\url{https://www.sciencedirect.com/science/article/pii/S0141118725004122}}
+\end{enumerate}
+
+\subsubsection{Research Gaps}
+\begin{itemize}
+    \item \textcolor{red}{\textbf{Gap 1:}} Adaptive modulation for varying underwater channel conditions
+    \item \textcolor{red}{\textbf{Gap 2:}} Semantic communication for bandwidth-constrained acoustic links
+    \item \textcolor{red}{\textbf{Gap 3:}} Hybrid acoustic-optical communication optimization
+    \item \textcolor{red}{\textbf{Gap 4:}} Secure communication using AI-based encryption
+\end{itemize}
+
+\subsubsection{Potential Research Contributions}
+\begin{itemize}
+    \item \textcolor{blue}{\textbf{Contribution 1:}} Develop neural network-based channel estimation and equalization
+    \item \textcolor{blue}{\textbf{Contribution 2:}} Create adaptive semantic communication protocols for underwater IoT
+    \item \textcolor{blue}{\textbf{Contribution 3:}} Design multi-modal communication systems combining acoustic and optical
+\end{itemize}
+
+%------------------------------------------------------------------------------
+\subsection{Topic 2.4: Underwater Swarm Robotics and Multi-Agent Systems}
+%------------------------------------------------------------------------------
+
+\subsubsection{Description}
+Bio-inspired coordination algorithms for underwater robot swarms using distributed AI for collective behavior.
+
+\subsubsection{Related Papers}
+\begin{enumerate}[leftmargin=*]
+    \item \textbf{Ramesh, S., Mann, S., Stumpf, A.} (2026). ``A Comprehensive Review of Bio-Inspired Approaches to Coordination, Communication, and System Architecture in Underwater Swarm Robotics.'' \textit{Journal of Marine Science and Engineering, arXiv:2601.12244}.\\
+    \textcolor{blue}{\url{https://arxiv.org/abs/2601.12244}}
+    
+    \item \textbf{Buchholz, M., Carlucho, I., Grimaldi, M., Petillot, Y.R.} (2025). ``Distributed AI Agents for Cognitive Underwater Robot Autonomy.'' \textit{arXiv:2507.23735}.\\
+    \textcolor{blue}{\url{https://arxiv.org/abs/2507.23735}}
+    
+    \item \textbf{Correa, D., Kaarlela, T., Fuentes, J., et al.} (2025). ``Multi-agent Reinforcement Learning for Robotized Coral Reef Sample Collection.'' \textit{arXiv:2507.16941}.\\
+    \textcolor{blue}{\url{https://arxiv.org/abs/2507.16941}}
+    
+    \item \textbf{Pirayeshshirazinezhad, R., Fathi, N.} (2025). ``Explainable AI-Enhanced Supervisory Control for Robust Multi-Agent Robotic Systems.'' \textit{arXiv:2509.15491}.\\
+    \textcolor{blue}{\url{https://arxiv.org/abs/2509.15491}}
+\end{enumerate}
+
+\subsubsection{Research Gaps}
+\begin{itemize}
+    \item \textcolor{red}{\textbf{Gap 1:}} Communication-constrained coordination in acoustic networks
+    \item \textcolor{red}{\textbf{Gap 2:}} Fault-tolerant swarm behaviors in harsh environments
+    \item \textcolor{red}{\textbf{Gap 3:}} Human-swarm interaction for supervised autonomy
+    \item \textcolor{red}{\textbf{Gap 4:}} Energy-aware task allocation in underwater swarms
+\end{itemize}
+
+\subsubsection{Potential Research Contributions}
+\begin{itemize}
+    \item \textcolor{blue}{\textbf{Contribution 1:}} Develop consensus algorithms for communication-denied underwater swarms
+    \item \textcolor{blue}{\textbf{Contribution 2:}} Create bio-inspired formation control using fish schooling behaviors
+    \item \textcolor{blue}{\textbf{Contribution 3:}} Design hierarchical multi-agent RL for cooperative underwater tasks
+\end{itemize}
+
+%------------------------------------------------------------------------------
+\subsection{Topic 2.5: Sonar-based Object Detection and Classification}
+%------------------------------------------------------------------------------
+
+\subsubsection{Description}
+AI methods for processing sonar data (side-scan, forward-looking, multibeam) for object detection and seabed mapping without relying on optical images.
+
+\subsubsection{Related Papers}
+\begin{enumerate}[leftmargin=*]
+    \item \textbf{Li, C., Guo, P., Meng, G., et al.} (2026). ``RSOD: Reliability-Guided Sonar Image Object Detection with Extremely Limited Labels.'' \textit{AAAI 2026, arXiv:2601.12715}.\\
+    \textcolor{blue}{\url{https://arxiv.org/abs/2601.12715}}
+    
+    \item \textbf{Shaukat, M.S., Käckenmeister, Y., Bader, S., Kirste, T.} (2025). ``Towards Training-Free Underwater 3D Object Detection from Sonar Point Clouds: A Comparison of Traditional and Deep Learning Approaches.'' \textit{IEEE Journal of Oceanic Engineering, arXiv:2508.18293}.\\
+    \textcolor{blue}{\url{https://arxiv.org/abs/2508.18293}}
+    
+    \item \textbf{Rubio-Solis, A., Nava-Balanzar, L., Salgado-Jimenez, T.} (2025). ``On-board Sonar Data Classification for Path Following in Underwater Vehicles using Fast Interval Type-2 Fuzzy Extreme Learning Machine.'' \textit{arXiv:2506.12762}.\\
+    \textcolor{blue}{\url{https://arxiv.org/abs/2506.12762}}
+\end{enumerate}
+
+\subsubsection{Research Gaps}
+\begin{itemize}
+    \item \textcolor{red}{\textbf{Gap 1:}} Limited labeled sonar datasets for supervised learning
+    \item \textcolor{red}{\textbf{Gap 2:}} Sonar image quality enhancement for deep learning
+    \item \textcolor{red}{\textbf{Gap 3:}} Real-time sonar processing on embedded systems
+    \item \textcolor{red}{\textbf{Gap 4:}} Fusion of multi-frequency sonar data
+\end{itemize}
+
+\subsubsection{Potential Research Contributions}
+\begin{itemize}
+    \item \textcolor{blue}{\textbf{Contribution 1:}} Develop self-supervised pre-training for sonar image understanding
+    \item \textcolor{blue}{\textbf{Contribution 2:}} Create synthetic sonar data generation for training augmentation
+    \item \textcolor{blue}{\textbf{Contribution 3:}} Design lightweight sonar classifiers for AUV deployment
+\end{itemize}
+
+%==============================================================================
+% CATEGORY 3: AI-BASED UNDERWATER SENSORS
+%==============================================================================
+\newpage
+\section{Category 3: Special Focus - AI-Based Underwater Sensors}
+\label{sec:sensors}
+
+This special category focuses specifically on AI-enhanced sensors for underwater applications, including acoustic sensors, pressure sensors, environmental monitoring sensors, and IoT networks.
+
+%------------------------------------------------------------------------------
+\subsection{Topic 3.1: AI-Enhanced Underwater Acoustic Sensor Networks (UASNs)}
+%------------------------------------------------------------------------------
+
+\subsubsection{Description}
+Intelligent sensor networks for underwater monitoring using machine learning for routing, localization, and data fusion.
+
+\subsubsection{Related Papers}
+\begin{enumerate}[leftmargin=*]
+    \item \textbf{Mohanraju, A.S., Lokam, A.} (2025). ``ADRP-DQL: An Adaptive Distributed Routing Protocol for Underwater Acoustic Sensor Networks using Deep Q-Learning.'' \textit{Ad Hoc Networks}.\\
+    \textcolor{blue}{\url{https://www.sciencedirect.com/science/article/pii/S1570870524003032}}
+    
+    \item \textbf{Homaei, M., Tarif, M., Di Bartolo, A., et al.} (2025). ``A Reinforcement Learning-Based Telematic Routing Protocol for the Internet of Underwater Things.'' \textit{arXiv:2506.00133}.\\
+    \textcolor{blue}{\url{https://arxiv.org/abs/2506.00133}}
+    
+    \item \textbf{Khoshvaght, P., Alhussein, M., Hosseinzadeh, M.} (2026). ``An Environment-aware Q-learning-based Trust Evaluation Scheme in Underwater Acoustic Sensor Networks (UASNs).'' \textit{Computer Standards \& Interfaces}.\\
+    \textcolor{blue}{\url{https://www.sciencedirect.com/science/article/pii/S0920548925001163}}
+    
+    \item \textbf{Hosseinzadeh, M., Haider, A., Khoshvaght, P.} (2025). ``A Q-learning-based Trust Model in Underwater Acoustic Sensor Networks (UASNs).'' \textit{Ad Hoc Networks}.\\
+    \textcolor{blue}{\url{https://www.sciencedirect.com/science/article/pii/S1570870525001660}}
+    
+    \item \textbf{Chowdhury, M.I., Phung, Q.V., Habibi, D.} (2025). ``Next-generation Underwater Localization: Artificial Intelligence-based and Energy-aware Approaches.'' \textit{Applied Ocean Research}.\\
+    \textcolor{blue}{\url{https://www.sciencedirect.com/science/article/pii/S0141118725004274}}
+\end{enumerate}
+
+\subsubsection{Research Gaps}
+\begin{itemize}
+    \item \textcolor{red}{\textbf{Gap 1:}} Energy-efficient AI inference on battery-powered underwater sensors
+    \item \textcolor{red}{\textbf{Gap 2:}} Adaptive routing under varying acoustic channel conditions
+    \item \textcolor{red}{\textbf{Gap 3:}} Security and trust management in distributed sensor networks
+    \item \textcolor{red}{\textbf{Gap 4:}} Localization accuracy in multipath-rich underwater environments
+\end{itemize}
+
+\subsubsection{Potential Research Contributions}
+\begin{itemize}
+    \item \textcolor{blue}{\textbf{Contribution 1:}} Develop TinyML models for edge AI in underwater sensors
+    \item \textcolor{blue}{\textbf{Contribution 2:}} Create federated learning framework for distributed underwater sensor networks
+    \item \textcolor{blue}{\textbf{Contribution 3:}} Design energy harvesting-aware AI scheduling for sustainable operations
+\end{itemize}
+
+%------------------------------------------------------------------------------
+\subsection{Topic 3.2: Passive Acoustic Monitoring (PAM) with AI}
+%------------------------------------------------------------------------------
+
+\subsubsection{Description}
+Automated analysis of underwater acoustic data from hydrophones for marine life monitoring, pollution detection, and environmental assessment.
+
+\subsubsection{Related Papers}
+\begin{enumerate}[leftmargin=*]
+    \item \textbf{Zhu, G., Deng, Z., Shen, J., Yang, J.} (2025). ``Passive Acoustic Monitoring of Underwater Well Leakages with Machine Learning: A Review.'' \textit{arXiv:2511.07598}.\\
+    \textcolor{blue}{\url{https://arxiv.org/abs/2511.07598}}
+    
+    \item \textbf{Zhou, X., Mizuno, K.} (2026). ``Benchmarking AI-driven Acoustic Monitoring for Floating Marine Debris: Challenges in Deep Learning-based Debris Extraction.'' \textit{Marine Pollution Bulletin}.\\
+    \textcolor{blue}{\url{https://www.sciencedirect.com/science/article/pii/S0025326X25011312}}
+    
+    \item \textbf{Hummel, H.I., Bhulai, S., Ghani, B., van der Mei, R.} (2025). ``Automated Data Curation for Self-supervised Learning in Underwater Acoustic Analysis.'' \textit{arXiv:2505.20066}.\\
+    \textcolor{blue}{\url{https://arxiv.org/abs/2505.20066}}
+    
+    \item \textbf{Nihal, R.A., Yen, B., Ashizawa, T., Nakadai, K.} (2025). ``Knowledge-Augmented Vision Language Models for Underwater Bioacoustic Spectrogram Analysis.'' \textit{arXiv:2509.05703}.\\
+    \textcolor{blue}{\url{https://arxiv.org/abs/2509.05703}}
+\end{enumerate}
+
+\subsubsection{Research Gaps}
+\begin{itemize}
+    \item \textcolor{red}{\textbf{Gap 1:}} Automated annotation of long-term PAM recordings
+    \item \textcolor{red}{\textbf{Gap 2:}} Detection of weak signals in high-noise environments
+    \item \textcolor{red}{\textbf{Gap 3:}} Multi-species classification in overlapping acoustic signatures
+    \item \textcolor{red}{\textbf{Gap 4:}} Real-time alert systems for environmental monitoring
+\end{itemize}
+
+\subsubsection{Potential Research Contributions}
+\begin{itemize}
+    \item \textcolor{blue}{\textbf{Contribution 1:}} Develop contrastive learning for unlabeled PAM data
+    \item \textcolor{blue}{\textbf{Contribution 2:}} Create anomaly detection systems for underwater pollution alerts
+    \item \textcolor{blue}{\textbf{Contribution 3:}} Design audio-visual AI for comprehensive marine ecosystem monitoring
+\end{itemize}
+
+%------------------------------------------------------------------------------
+\subsection{Topic 3.3: AI-Driven Environmental Sensors for Underwater Monitoring}
+%------------------------------------------------------------------------------
+
+\subsubsection{Description}
+Integration of AI with environmental sensors (temperature, pressure, salinity, pH) for smart underwater monitoring systems.
+
+\subsubsection{Related Papers}
+\begin{enumerate}[leftmargin=*]
+    \item \textbf{Jahanbakht, M., Tiernan, A., Waltham, N.J.} (2026). ``Linking Fish Activity and Turbidity through Visual and Sensor Data Fusion and Deep Learning.'' \textit{Marine Pollution Bulletin}.\\
+    \textcolor{blue}{\url{https://www.sciencedirect.com/science/article/pii/S0025326X25015462}}
+    
+    \item \textbf{Li, Y., Liu, B., Yu, L.} (2026). ``Dual-parametric Demodulation of Temperature and Pressure for EFPI-FBG Sensors based on Deep Learning Methods.'' \textit{Optics and Lasers in Engineering}.\\
+    \textcolor{blue}{\url{https://www.sciencedirect.com/science/article/pii/S0143816625006670}}
+    
+    \item \textbf{Song, Y., Zou, Y., Sun, H.} (2024). ``Coral Bionic E-skin for Motion Monitoring and Intelligent Recognition of Underwater Communication Commands Assisted by Deep Learning.'' \textit{Chemical Engineering Journal}.\\
+    \textcolor{blue}{\url{https://www.sciencedirect.com/science/article/pii/S1385894724055980}}
+    
+    \item \textbf{Bianconi, A., Furlan, E., Critto, A.} (2026). ``Harnessing AI for Smarter Water Management under a Changing Climate: A Review of Machine Learning and Deep Learning Applications.'' \textit{Ocean \& Coastal Management}.\\
+    \textcolor{blue}{\url{https://www.sciencedirect.com/science/article/pii/S0964569126000025}}
+\end{enumerate}
+
+\subsubsection{Research Gaps}
+\begin{itemize}
+    \item \textcolor{red}{\textbf{Gap 1:}} Sensor drift compensation using AI
+    \item \textcolor{red}{\textbf{Gap 2:}} Multi-sensor fusion for comprehensive environmental assessment
+    \item \textcolor{red}{\textbf{Gap 3:}} Predictive maintenance for underwater sensor networks
+    \item \textcolor{red}{\textbf{Gap 4:}} Edge AI for real-time environmental parameter estimation
+\end{itemize}
+
+\subsubsection{Potential Research Contributions}
+\begin{itemize}
+    \item \textcolor{blue}{\textbf{Contribution 1:}} Develop neural network-based sensor calibration methods
+    \item \textcolor{blue}{\textbf{Contribution 2:}} Create multi-modal sensor fusion framework for water quality monitoring
+    \item \textcolor{blue}{\textbf{Contribution 3:}} Design AI-based early warning systems for marine ecosystem health
+\end{itemize}
+
+%------------------------------------------------------------------------------
+\subsection{Topic 3.4: AI for Infrastructure Monitoring Sensors}
+%------------------------------------------------------------------------------
+
+\subsubsection{Description}
+Deep learning applications for underwater infrastructure inspection using specialized sensors for dam inspection, pipeline monitoring, and structural health assessment.
+
+\subsubsection{Related Papers}
+\begin{enumerate}[leftmargin=*]
+    \item \textbf{Kang, F., Huang, B., Wan, G.} (2025). ``Automated Detection of Underwater Dam Damage using Remotely Operated Vehicles and Deep Learning Technologies.'' \textit{Automation in Construction}.\\
+    \textcolor{blue}{\url{https://www.sciencedirect.com/science/article/pii/S0926580525000111}}
+    
+    \item \textbf{Sun, W., Hou, S., Zhang, J.} (2025). ``Phased Array Ultrasonic and Deep Learning based Internal Defect Detection in Underwater Concrete Bridge Structures.'' \textit{Case Studies in Construction Materials}.\\
+    \textcolor{blue}{\url{https://www.sciencedirect.com/science/article/pii/S2214509525007442}}
+    
+    \item \textbf{Dhungana, P., Fresta, M., Tamrakar, N., Dhungana, H.} (2025). ``YOLO-Based Pipeline Monitoring in Challenging Visual Environments.'' \textit{arXiv:2507.02967}.\\
+    \textcolor{blue}{\url{https://arxiv.org/abs/2507.02967}}
+\end{enumerate}
+
+\subsubsection{Research Gaps}
+\begin{itemize}
+    \item \textcolor{red}{\textbf{Gap 1:}} Autonomous defect detection in complex underwater structures
+    \item \textcolor{red}{\textbf{Gap 2:}} Integration of multiple sensor modalities (ultrasonic, visual, sonar)
+    \item \textcolor{red}{\textbf{Gap 3:}} Prognostic health management using AI
+    \item \textcolor{red}{\textbf{Gap 4:}} Digital twin creation for underwater infrastructure
+\end{itemize}
+
+\subsubsection{Potential Research Contributions}
+\begin{itemize}
+    \item \textcolor{blue}{\textbf{Contribution 1:}} Develop multi-sensor fusion for comprehensive structural assessment
+    \item \textcolor{blue}{\textbf{Contribution 2:}} Create AI-based crack detection for underwater concrete structures
+    \item \textcolor{blue}{\textbf{Contribution 3:}} Design predictive maintenance systems for offshore infrastructure
+\end{itemize}
+
+%==============================================================================
+% SUMMARY TABLE
+%==============================================================================
+\newpage
+\section{Summary: Research Topics at a Glance}
+\label{sec:summary}
+
+\begin{longtable}{|p{0.5cm}|p{4.5cm}|p{2.5cm}|p{5cm}|}
+\hline
+\textbf{No.} & \textbf{Research Topic} & \textbf{Category} & \textbf{Key Research Gap} \\
+\hline
+\endfirsthead
+\hline
+\textbf{No.} & \textbf{Research Topic} & \textbf{Category} & \textbf{Key Research Gap} \\
+\hline
+\endhead
+\hline
+\endfoot
+1 & Underwater Image Enhancement & Image-based & Real-time processing on embedded devices \\
+\hline
+2 & Underwater Object Detection (YOLO) & Image-based & Small object detection in low visibility \\
+\hline
+3 & Underwater Segmentation & Image-based & Open-vocabulary marine species segmentation \\
+\hline
+4 & Underwater 3D Reconstruction & Image-based & Real-time SLAM for AUVs \\
+\hline
+5 & Vision-Language Models & Image-based & Underwater-specific VLM fine-tuning \\
+\hline
+6 & Acoustic Target Recognition & Non-image & Noise-robust classification \\
+\hline
+7 & AUV Navigation & Non-image & Sim-to-real transfer for underwater RL \\
+\hline
+8 & Underwater Communication & Non-image & Semantic communication for acoustic links \\
+\hline
+9 & Swarm Robotics & Non-image & Communication-constrained coordination \\
+\hline
+10 & Sonar-based Detection & Non-image & Self-supervised sonar understanding \\
+\hline
+11 & Acoustic Sensor Networks & Sensors & TinyML for underwater edge devices \\
+\hline
+12 & Passive Acoustic Monitoring & Sensors & Automated annotation of PAM data \\
+\hline
+13 & Environmental Sensors & Sensors & Multi-sensor fusion for water quality \\
+\hline
+14 & Infrastructure Monitoring & Sensors & Multi-modal defect detection \\
+\hline
+\end{longtable}
+
+%==============================================================================
+% RECOMMENDATIONS
+%==============================================================================
+\section{Recommendations for MPhil Research}
+\label{sec:recommendations}
+
+Based on the current state of the field and identified research gaps, here are our top recommendations for MPhil-level research:
+
+\subsection{High Impact Topics (Recommended)}
+\begin{enumerate}
+    \item \textbf{Lightweight Deep Learning for Underwater Image Enhancement} - High demand, clear evaluation metrics, achievable scope
+    \item \textbf{Self-Supervised Learning for Underwater Acoustic Classification} - Novel approach addressing data scarcity
+    \item \textbf{TinyML for Underwater Sensor Networks} - Practical impact, growing interest in edge AI
+\end{enumerate}
+
+\subsection{Emerging Topics (Future-Oriented)}
+\begin{enumerate}
+    \item Vision-Language Models for underwater scene understanding
+    \item Physics-aware Neural Radiance Fields for underwater 3D reconstruction
+    \item Federated Learning for distributed underwater sensor networks
+\end{enumerate}
+
+\subsection{Practical Considerations}
+\begin{itemize}
+    \item \textbf{Dataset Availability:} Some topics have limited public datasets; consider topics where datasets exist or can be created
+    \item \textbf{Computational Resources:} Image-based topics typically require GPU resources
+    \item \textbf{Hardware Requirements:} Sensor-based topics may require access to underwater equipment
+    \item \textbf{Collaboration Opportunities:} Consider topics where industry or oceanographic institutions can provide data
+\end{itemize}
+
+%==============================================================================
+% BIBLIOGRAPHY SECTION
+%==============================================================================
+\section{Key References for Further Reading}
+\label{sec:references}
+
+\subsection{Survey Papers}
+\begin{enumerate}
+    \item Elmezain, M., et al. (2025). ``Advancing underwater vision: a survey of deep learning models for underwater object recognition and tracking.'' IEEE Access.
+    \item Nabahirwa, E., et al. (2025). ``A Structured Review of Underwater Object Detection Challenges and Solutions.'' arXiv:2509.08490.
+    \item Naveen, P. (2025). ``Advancements in underwater imaging through machine learning.'' Multimedia Tools and Applications.
+\end{enumerate}
+
+\subsection{Benchmark Datasets Mentioned}
+\begin{enumerate}
+    \item \textbf{AquaOV255} - 255 categories, 20K+ underwater images for open-vocabulary segmentation
+    \item \textbf{MARIS} - Large-scale fine-grained marine instance segmentation benchmark
+    \item \textbf{OceanGym} - Benchmark environment for underwater embodied agents
+    \item \textbf{UVLM Benchmark} - Video Language Model benchmark for underwater understanding
+\end{enumerate}
+
+%==============================================================================
+% PUBLICLY AVAILABLE DATASETS WITH DOWNLOAD LINKS
+%==============================================================================
+\newpage
+\section{Publicly Available Datasets with Download Links}
+\label{sec:datasets}
+
+\textbf{\textcolor{red}{Important:}} The following datasets are publicly available and can be used for MPhil research. This makes the corresponding research topics more feasible.
+
+%------------------------------------------------------------------------------
+\subsection{Image Enhancement Datasets}
+%------------------------------------------------------------------------------
+
+\begin{enumerate}[leftmargin=*]
+    \item \textbf{UIEB (Underwater Image Enhancement Benchmark)}\\
+    \textit{Description:} 950 real-world underwater images, 890 with reference images, 60 challenging images\\
+    \textit{Best for:} Topic 1.1 - Underwater Image Enhancement\\
+    \textcolor{blue}{\textbf{Download Links:}}\\
+    • Raw Images: \url{https://drive.google.com/open?id=12W_kkblc2Vryb9zHQ6BfGQ_NKUfXYk13}\\
+    • Reference Images: \url{https://drive.google.com/open?id=1cA-8CzajnVEL4feBRKdBxjEe6hwql6Z7}\\
+    • Project Page: \url{https://li-chongyi.github.io/proj_benchmark.html}
+    
+    \item \textbf{EUVP (Enhancing Underwater Visual Perception) Dataset}\\
+    \textit{Description:} Large-scale paired and unpaired underwater images for enhancement\\
+    \textit{Best for:} Topic 1.1 - Underwater Image Enhancement\\
+    \textcolor{blue}{\textbf{Download Links:}}\\
+    • Kaggle: \url{https://www.kaggle.com/datasets/pamuduranasinghe/euvp-dataset}\\
+    • GitHub: \url{https://github.com/IRVLab/FUnIE-GAN}
+    
+    \item \textbf{UIEB Dataset (Raw)}\\
+    \textit{Description:} Raw underwater images for enhancement research\\
+    \textcolor{blue}{\textbf{Download:}} \url{https://www.kaggle.com/datasets/larjeck/uieb-dataset-raw}
+\end{enumerate}
+
+%------------------------------------------------------------------------------
+\subsection{Object Detection Datasets}
+%------------------------------------------------------------------------------
+
+\begin{enumerate}[leftmargin=*]
+    \item \textbf{Underwater Object Detection Dataset (Aquarium/COTS)}\\
+    \textit{Description:} Annotated underwater objects for YOLO training\\
+    \textit{Best for:} Topic 1.2 - Underwater Object Detection\\
+    \textcolor{blue}{\textbf{Download:}} \url{https://www.kaggle.com/datasets/slavkoprytula/aquarium-data-cots}
+    
+    \item \textbf{Underwater Trash Detection Dataset}\\
+    \textit{Description:} Images of underwater trash/debris with annotations\\
+    \textit{Best for:} Topic 1.2 - Object Detection, Environmental Monitoring\\
+    \textcolor{blue}{\textbf{Download:}} \url{https://www.kaggle.com/datasets/shivamb/underwater-trash-detection}
+    
+    \item \textbf{Underwater Plastic Pollution Detection}\\
+    \textit{Description:} Dataset for detecting plastic waste underwater\\
+    \textit{Best for:} Topic 1.2 - Object Detection for Pollution\\
+    \textcolor{blue}{\textbf{Download:}} \url{https://www.kaggle.com/datasets/arnavs19/underwater-plastic-pollution-detection}
+    
+    \item \textbf{UOT32 (Underwater Object Tracking) Dataset}\\
+    \textit{Description:} 32 underwater video sequences for object tracking\\
+    \textit{Best for:} Topic 1.2 - Object Detection \& Tracking\\
+    \textcolor{blue}{\textbf{Download:}} \url{https://www.kaggle.com/datasets/landrykezebou/uot32-underwater-object-tracking-dataset}
+    
+    \item \textbf{Brackish Dataset}\\
+    \textit{Description:} Underwater images from brackish water environments\\
+    \textit{Best for:} Topic 1.2 - Marine Species Detection\\
+    \textcolor{blue}{\textbf{Download:}} \url{https://www.kaggle.com/datasets/aalborguniversity/brackish-dataset}
+\end{enumerate}
+
+%------------------------------------------------------------------------------
+\subsection{Segmentation Datasets}
+%------------------------------------------------------------------------------
+
+\begin{enumerate}[leftmargin=*]
+    \item \textbf{SUIM (Semantic Segmentation of Underwater Imagery)}\\
+    \textit{Description:} 1525 training + 110 test images with pixel-level annotations for 8 classes (divers, fish, reefs, robots, etc.)\\
+    \textit{Best for:} Topic 1.3 - Underwater Segmentation\\
+    \textcolor{blue}{\textbf{Download Links:}}\\
+    • Google Drive: \url{https://drive.google.com/file/d/1uEnlqKrlt6lITc_i80NTtb7iHGcO47sU/view}\\
+    • Project Page: \url{http://irvlab.cs.umn.edu/resources/suim-dataset}\\
+    • GitHub Code: \url{https://github.com/xahidbuffon/SUIM}\\
+    • Kaggle: \url{https://www.kaggle.com/datasets/ashish2001/semantic-segmentation-of-underwater-imagery-suim}
+\end{enumerate}
+
+%------------------------------------------------------------------------------
+\subsection{Sonar \& Acoustic Datasets}
+%------------------------------------------------------------------------------
+
+\begin{enumerate}[leftmargin=*]
+    \item \textbf{Sonar Data (Mines vs Rocks)}\\
+    \textit{Description:} Classic sonar dataset for binary classification\\
+    \textit{Best for:} Topic 2.5 - Sonar-based Detection\\
+    \textcolor{blue}{\textbf{Download:}} \url{https://www.kaggle.com/datasets/mahmudulhaqueshawon/sonar-data}
+    
+    \item \textbf{ShipsEar Dataset}\\
+    \textit{Description:} Underwater acoustic recordings of ships for UATR\\
+    \textit{Best for:} Topic 2.1 - Underwater Acoustic Target Recognition\\
+    \textcolor{blue}{\textbf{Download:}} \url{https://atlanttic.uvigo.es/underwaternoise/}
+    
+    \item \textbf{DeepShip Dataset}\\
+    \textit{Description:} Large-scale ship-radiated noise dataset\\
+    \textit{Best for:} Topic 2.1 - Acoustic Classification\\
+    \textcolor{blue}{\textbf{Download:}} \url{https://github.com/irfankamboh/DeepShip}
+\end{enumerate}
+
+%------------------------------------------------------------------------------
+\subsection{Environmental \& Sensor Datasets}
+%------------------------------------------------------------------------------
+
+\begin{enumerate}[leftmargin=*]
+    \item \textbf{Underwater Surface Temperature Dataset}\\
+    \textit{Description:} Temperature data for underwater environmental monitoring\\
+    \textit{Best for:} Topic 3.3 - Environmental Sensors\\
+    \textcolor{blue}{\textbf{Download:}} \url{https://www.kaggle.com/datasets/shivamb/underwater-surface-temperature-dataset}
+    
+    \item \textbf{Underwater Marine Data Cables}\\
+    \textit{Description:} Dataset for underwater infrastructure monitoring\\
+    \textit{Best for:} Topic 3.4 - Infrastructure Monitoring\\
+    \textcolor{blue}{\textbf{Download:}} \url{https://www.kaggle.com/datasets/sndorburian/underwater-marine-data-cables}
+\end{enumerate}
+
+%------------------------------------------------------------------------------
+\subsection{Multi-Purpose \& Miscellaneous Datasets}
+%------------------------------------------------------------------------------
+
+\begin{enumerate}[leftmargin=*]
+    \item \textbf{Underwater Dataset (8 Classes with Labels)}\\
+    \textit{Description:} Multi-class underwater object dataset\\
+    \textcolor{blue}{\textbf{Download:}} \url{https://www.kaggle.com/datasets/akshatsng/underwater-dataset-for-8-classes-with-label}
+    
+    \item \textbf{UMD RAM Qubo Underwater Vision}\\
+    \textit{Description:} Underwater robotics vision dataset\\
+    \textit{Best for:} AUV Navigation, Object Detection\\
+    \textcolor{blue}{\textbf{Download:}} \url{https://www.kaggle.com/datasets/kokecacao/umd-ram-qubo-underwater-vision}
+    
+    \item \textbf{Underwater Caddy Gestures}\\
+    \textit{Description:} Hand gesture recognition underwater\\
+    \textit{Best for:} Human-Robot Interaction Underwater\\
+    \textcolor{blue}{\textbf{Download:}} \url{https://www.kaggle.com/datasets/ssahu912/underwater-caddy-gestures}
+    
+    \item \textbf{Luderick Seagrass - Real-Time Detection}\\
+    \textit{Description:} Fish and seagrass detection dataset\\
+    \textit{Best for:} Marine Species Detection\\
+    \textcolor{blue}{\textbf{Download:}} \url{https://www.kaggle.com/datasets/ricardfos/luderick-seagrass}
+\end{enumerate}
+
+%------------------------------------------------------------------------------
+\subsection{Topics with Best Dataset Availability (Recommended for MPhil)}
+%------------------------------------------------------------------------------
+
+\begin{center}
+\begin{tabular}{|p{5cm}|p{3cm}|p{4.5cm}|}
+\hline
+\textbf{Research Topic} & \textbf{Dataset(s)} & \textbf{Feasibility} \\
+\hline
+Underwater Image Enhancement & UIEB, EUVP & \textcolor{green}{\textbf{HIGH}} - Multiple datasets available \\
+\hline
+Underwater Object Detection & Aquarium, Trash, Plastic & \textcolor{green}{\textbf{HIGH}} - Many options \\
+\hline
+Underwater Segmentation & SUIM & \textcolor{green}{\textbf{HIGH}} - Well-established benchmark \\
+\hline
+Acoustic Target Recognition & ShipsEar, DeepShip & \textcolor{yellow}{\textbf{MEDIUM}} - Some datasets available \\
+\hline
+Sonar-based Detection & Sonar Data & \textcolor{yellow}{\textbf{MEDIUM}} - Limited but usable \\
+\hline
+Environmental Sensors & Temperature Dataset & \textcolor{orange}{\textbf{LOW}} - Few options \\
+\hline
+\end{tabular}
+\end{center}
+
+%==============================================================================
+% CONCLUSION
+%==============================================================================
+\section{Conclusion}
+\label{sec:conclusion}
+
+This document has presented a comprehensive overview of AI research topics in underwater environments suitable for MPhil-level research. The topics span three major categories:
+
+\begin{enumerate}
+    \item \textbf{Image-based AI:} Focus on visual data processing including image enhancement, object detection, segmentation, 3D reconstruction, and vision-language models.
+    
+    \item \textbf{Non-image based AI:} Focus on acoustic processing, autonomous navigation, communication systems, swarm robotics, and sonar-based methods.
+    
+    \item \textbf{AI-based Sensors:} Special focus on intelligent sensor networks, passive acoustic monitoring, environmental sensing, and infrastructure inspection.
+\end{enumerate}
+
+Each topic includes recent publications with author names and years for reference, clearly identified research gaps, and potential contributions for novel research. The field of AI in underwater environments is rapidly evolving, with significant opportunities for impactful research contributions.
+
+\vspace{1cm}
+\hrule
+\vspace{0.5cm}
+\textit{Document prepared for MPhil Research Guidance - January 2026}
+
+\end{document}
